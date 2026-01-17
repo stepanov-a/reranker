@@ -1,0 +1,9 @@
+﻿services:
+  reranker.api:
+    image: reranker.api
+    build:
+      context: .
+      dockerfile: Reranker.API/Dockerfile
+    environment:
+      MODEL_NAME: qwen2.5:14b
+      MODEL_SERVICE_URL: "http://localhost:11434/api/generate"

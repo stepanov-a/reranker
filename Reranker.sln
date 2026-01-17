@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reranker.API", "Reranker.API\Reranker.API.csproj", "{D80DDA89-D57F-4BF9-B722-42BBD548D73F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{ACD6B8FE-7E65-4060-A40E-B6913E37192D}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Reranker", "Reranker\Reranker.csproj", "{34B89A15-E64F-4728-AAD9-08948B71B1F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D80DDA89-D57F-4BF9-B722-42BBD548D73F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D80DDA89-D57F-4BF9-B722-42BBD548D73F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D80DDA89-D57F-4BF9-B722-42BBD548D73F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D80DDA89-D57F-4BF9-B722-42BBD548D73F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34B89A15-E64F-4728-AAD9-08948B71B1F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34B89A15-E64F-4728-AAD9-08948B71B1F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34B89A15-E64F-4728-AAD9-08948B71B1F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34B89A15-E64F-4728-AAD9-08948B71B1F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
